@@ -277,4 +277,9 @@ html:has(.hub){background:var(--mist)}
 .hub .tile{width:40px;height:40px}
 }
 @media(max-width:23rem){.hub .link-row{grid-template-columns:32px minmax(0,1fr) .85rem;padding:.8rem .55rem;gap:.6rem}.hub .tile{width:32px;height:36px;font-size:.73rem}}
-
+.car .cv-files{display:grid;gap:.85rem;margin-top:1.75rem;max-width:23rem}
+.car .cv-files a{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem .75rem;min-height:3.25rem;padding:.75rem 1rem;border:2px solid var(--blue);border-radius:.5rem;color:var(--blue);font-size:1rem;font-weight:650;line-height:1.35;text-decoration:none}
+.car .cv-files a:first-child{background:var(--blue);color:#fff}
+.car .cv-files small{font-size:.84rem;font-weight:500;white-space:nowrap}
+.car .cv-files small span{display:inline-block;margin-left:.25rem;font-size:1rem;font-weight:750}
+.car .cv-files a:hover,.car .cv-files a:focus-visible{background:var(--ink);border-color:var(--ink);color:#fff}
